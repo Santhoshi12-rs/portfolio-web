@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santhoshi Sampathu | AI, Cybersecurity &amp; Web Development Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Santhoshi Sampathu — College student focused on Artificial Intelligence, Cybersecurity, Web Development, and Social Account Management. Creator of AgriVoice and AI-driven projects."
+  />
+  <meta property="og:title" content="Santhoshi Sampathu — Student Portfolio" />
+  <meta
+    property="og:description"
+    content="AI, Cybersecurity, Web Development &amp; Social Account Management. Certified across IBM, Deloitte, EY, Microsoft, Cisco, and Infosys Springboard."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Santhoshi Sampathu home">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-text">Santhoshi Sampathu</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#focus" class="nav-link">Focus Areas</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="print-btn"
+          title="Print or save portfolio summary as PDF"
+          aria-label="Print or save portfolio summary as PDF"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="btn-label-desktop">Save PDF</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#certifications" class="mobile-nav-link">Certifications</a>
+        <a href="#focus" class="mobile-nav-link">Focus Areas</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Entry-Level Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="accent-text">Santhoshi Sampathu</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            College student building practical solutions across <strong>Artificial Intelligence</strong>,
+            <strong>Web Development</strong>, and <strong>Cybersecurity</strong> &mdash; paired with hands-on
+            <strong>Social Account Management</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/santhoshi-sampath-a22b72331/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn Profile
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+            <button
+              type="button"
+              class="btn btn-ghost"
+              id="copy-email-hero"
+              data-email="santhoshisampath6@gmail.com"
+            >
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-contact-line">
+            <span>Direct Email:</span>
+            <a href="mailto:santhoshisampath6@gmail.com">santhoshisampath6@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Card for Recruiters -->
+        <aside class="snapshot-card" aria-label="Recruiter quick summary">
+          <div class="snapshot-header">
+            <span class="mono-tag">RECRUITER SNAPSHOT</span>
+            <span class="snapshot-badge">Student Builder</span>
+          </div>
+
+          <ul class="snapshot-list">
+            <li>
+              <span class="snapshot-label">Core Domains</span>
+              <span class="snapshot-value">AI, Cybersecurity, Web Dev, Social Media</span>
+            </li>
+            <li>
+              <span class="snapshot-label">Flagship Web Build</span>
+              <span class="snapshot-value">AgriVoice (Multilingual Farmer Platform)</span>
+            </li>
+            <li>
+              <span class="snapshot-label">AI Projects</span>
+              <span class="snapshot-value">Dynamic Mail Automation, Expense Tracker, AI Mind Maze</span>
+            </li>
+            <li>
+              <span class="snapshot-label">Selection Highlight</span>
+              <span class="snapshot-value">Selected &mdash; Microsoft Bootcamp Sessions</span>
+            </li>
+            <li>
+              <span class="snapshot-label">Certified By</span>
+              <span class="snapshot-value">IBM, Deloitte, EY, Microsoft, Cisco, Infosys Springboard</span>
+            </li>
+          </ul>
+
+          <div class="snapshot-footer">
+            <a href="#contact" class="snapshot-cta">Schedule a Conversation &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Value Proposition -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-tag">01 / PROFILE</span>
+          <h2>Bridging Engineering, Security &amp; Real-World Impact</h2>
+          <p class="section-lead">
+            I approach technology with a builder&rsquo;s mindset: solving tangible human problems with accessible software,
+            automating repetitive workflows with AI, and maintaining a security-conscious foundation.
+          </p>
+        </div>
+
+        <div class="metrics-strip reveal">
+          <div class="metric-item">
+            <span class="metric-number">4+</span>
+            <span class="metric-label">Applied AI &amp; Web Projects Built</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number">6</span>
+            <span class="metric-label">Industry Certification Issuers</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number">Microsoft</span>
+            <span class="metric-label">Bootcamp Sessions Selected</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number">4</span>
+            <span class="metric-label">Interdisciplinary Focus Areas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="mono-tag">02 / SELECTED WORK</span>
+            <h2>Featured Projects</h2>
+            <p class="section-lead">
+              Hands-on applications spanning multilingual web accessibility and practical AI automation.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI Systems</button>
+          </div>
+        </div>
+
+        <!-- Flagship Featured Project: AgriVoice -->
+        <article class="featured-project reveal" data-category="web">
+          <div class="featured-badge-row">
+            <span class="pill pill-accent">Flagship Web Project</span>
+            <span class="pill">Multilingual Accessibility</span>
+          </div>
+
+          <div class="featured-grid">
+            <div>
+              <h3 class="project-title-lg">AgriVoice &mdash; Multilingual Farmer Support Platform</h3>
+              <p class="project-summary">
+                A dedicated web platform designed to empower farmers with accessible, multimodal agricultural guidance.
+                Farmers can interact through inbuilt voice messages, image uploads, or text, receive actionable
+                suggestions, and download outputs as PDF or text files in their own regional language.
+              </p>
+
+              <ul class="feature-bullets">
+                <li><strong>Multimodal Input:</strong> Supports inbuilt voice messaging, image uploads, and text queries.</li>
+                <li><strong>Smart Suggestions:</strong> Delivers structured, farmer-friendly recommendations.</li>
+                <li><strong>Regional Language Support:</strong> Multi-language interface built for broader accessibility.</li>
+                <li><strong>Offline-Ready Export:</strong> Download responses directly as <strong>PDF</strong> or <strong>Text</strong> in the user&rsquo;s regional language.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tech-tag">Web Development</span>
+                <span class="tech-tag">Voice Messaging</span>
+                <span class="tech-tag">Image Upload</span>
+                <span class="tech-tag">Multi-Language</span>
+                <span class="tech-tag">PDF &amp; Text Export</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="agrivoice">
+                  View Project Breakdown
+                </button>
+              </div>
+            </div>
+
+            <div class="featured-visual" aria-hidden="true">
+              <div class="workflow-diagram">
+                <div class="wf-step">
+                  <span class="wf-step-num">01</span>
+                  <div>
+                    <strong>Input Layer</strong>
+                    <span>Voice Message &bull; Image &bull; Text</span>
+                  </div>
+                </div>
+                <div class="wf-connector"></div>
+                <div class="wf-step">
+                  <span class="wf-step-num">02</span>
+                  <div>
+                    <strong>Processing &amp; Guidance</strong>
+                    <span>Contextual Suggestions in Regional Language</span>
+                  </div>
+                </div>
+                <div class="wf-connector"></div>
+                <div class="wf-step wf-step-highlight">
+                  <span class="wf-step-num">03</span>
+                  <div>
+                    <strong>Portable Output</strong>
+                    <span>Download as Regional PDF or TXT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- AI Projects Grid -->
+        <div class="projects-grid">
+          <!-- Dynamic Mail Automation -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="card-top">
+              <span class="pill pill-ai">AI Automation</span>
+              <span class="mono-index">02</span>
+            </div>
+            <h3>Dynamic Mail Automation</h3>
+            <p>
+              An AI-powered email automation system built to streamline repetitive communication workflows by generating
+              and handling context-aware, dynamic email content efficiently.
+            </p>
+            <div class="tag-row">
+              <span class="tech-tag">Artificial Intelligence</span>
+              <span class="tech-tag">Workflow Automation</span>
+              <span class="tech-tag">Dynamic Content</span>
+            </div>
+            <button type="button" class="card-link-btn open-modal-btn" data-project="mail-automation">
+              View Case Summary &rarr;
+            </button>
+          </article>
+
+          <!-- Expense Tracker -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="card-top">
+              <span class="pill pill-ai">AI Utility</span>
+              <span class="mono-index">03</span>
+            </div>
+            <h3>AI Expense Tracker</h3>
+            <p>
+              An intelligent personal finance tool designed to help users log, organize, and understand spending
+              patterns with AI-driven tracking and structured financial clarity.
+            </p>
+            <div class="tag-row">
+              <span class="tech-tag">Artificial Intelligence</span>
+              <span class="tech-tag">Expense Analytics</span>
+              <span class="tech-tag">User-Centric UI</span>
+            </div>
+            <button type="button" class="card-link-btn open-modal-btn" data-project="expense-tracker">
+              View Case Summary &rarr;
+            </button>
+          </article>
+
+          <!-- AI Mind Maze Game -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="card-top">
+              <span class="pill pill-ai">Interactive AI</span>
+              <span class="mono-index">04</span>
+            </div>
+            <h3>AI Mind Maze Game</h3>
+            <p>
+              An interactive puzzle and maze experience powered by AI logic, combining engaging gameplay mechanics
+              with intelligent decision-making and problem-solving challenges.
+            </p>
+            <div class="tag-row">
+              <span class="tech-tag">Artificial Intelligence</span>
+              <span class="tech-tag">Game Logic</span>
+              <span class="tech-tag">Interactive Experience</span>
+            </div>
+            <button type="button" class="card-link-btn open-modal-btn" data-project="mind-maze">
+              View Case Summary &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Recognition -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-tag">03 / CREDENTIALS &amp; SELECTION</span>
+          <h2>Certifications &amp; Milestones</h2>
+          <p class="section-lead">
+            Verified learning across global technology and consulting leaders, complemented by competitive program selection.
+          </p>
+        </div>
+
+        <!-- Highlighted Selection Banner -->
+        <div class="achievement-banner reveal">
+          <div class="achievement-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <div class="achievement-content">
+            <span class="mono-tag">PROGRAM SELECTION</span>
+            <h3>Selected for Microsoft Bootcamp Sessions</h3>
+            <p>
+              Chosen to participate in Microsoft Bootcamp sessions, gaining direct exposure to industry-standard
+              engineering practices, cloud/AI concepts, and collaborative problem-solving.
+            </p>
+          </div>
+        </div>
+
+        <!-- Certification Issuers Grid -->
+        <div class="certs-grid reveal">
+          <div class="cert-card">
+            <div class="cert-issuer">IBM</div>
+            <p class="cert-note">Industry Certification</p>
+            <span class="cert-tag">Technology &amp; AI Foundations</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Deloitte</div>
+            <p class="cert-note">Industry Certification</p>
+            <span class="cert-tag">Enterprise &amp; Tech Simulation</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">EY</div>
+            <p class="cert-note">Industry Certification</p>
+            <span class="cert-tag">Consulting &amp; Digital Readiness</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Microsoft</div>
+            <p class="cert-note">Industry Certification</p>
+            <span class="cert-tag">Cloud, AI &amp; Bootcamp Track</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Cisco</div>
+            <p class="cert-note">Industry Certification</p>
+            <span class="cert-tag">Networking &amp; Cybersecurity</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Infosys Springboard</div>
+            <p class="cert-note">Industry Certification</p>
+            <span class="cert-tag">Software &amp; Digital Skills</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Areas / Skills -->
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-tag">04 / CAPABILITIES</span>
+          <h2>Core Focus Areas</h2>
+          <p class="section-lead">
+            A balanced profile combining technical software development, security awareness, and digital communication.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                <path d="M16 14H8a4 4 0 0 0-4 4v2h16v-2a4 4 0 0 0-4-4z"></path>
+              </svg>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>
+              Designing practical AI-driven applications including dynamic email automation, smart expense tracking,
+              and interactive AI game logic.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              Building inclusive, responsive web applications with multimodal inputs (voice, image, text),
+              multilingual support, and document export workflows.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Cybersecurity</h3>
+            <p>
+              Dedicated to secure-by-design development, networking fundamentals, and continuous cybersecurity
+              upskilling backed by Cisco and industry certifications.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+            </div>
+            <h3>Social Account Management</h3>
+            <p>
+              Managing digital presence with structured content planning, audience engagement, consistent brand voice,
+              and growth-oriented communication.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="mono-tag">05 / GET IN TOUCH</span>
+          <h2>Let&rsquo;s Connect for Opportunities</h2>
+          <p class="section-lead">
+            Looking for a motivated student ready to contribute across AI, Web Development, Cybersecurity, or Social
+            Account Management? I would love to hear from you.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-card">
+              <span class="contact-card-label">Email</span>
+              <a href="mailto:santhoshisampath6@gmail.com" class="contact-card-value">
+                santhoshisampath6@gmail.com
+              </a>
+              <button
+                type="button"
+                class="text-action-btn"
+                id="copy-email-contact"
+                data-email="santhoshisampath6@gmail.com"
+              >
+                Copy address
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/santhoshi-sampath-a22b72331/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card-value"
+              >
+                linkedin.com/in/santhoshi-sampath-a22b72331
+              </a>
+              <span class="contact-card-hint">Opens in a new tab</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <h3>Send a Quick Message</h3>
+          <p class="form-note">Prepares a pre-filled email directly in your mail client.</p>
+
+          <div class="form-group">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="e.g., Priya Nair (HR / Recruiter)" required />
+          </div>
+
+          <div class="form-group">
+            <label for="sender-subject">Topic / Role</label>
+            <input
+              type="text"
+              id="sender-subject"
+              name="subject"
+              placeholder="e.g., Internship Opportunity / Interview Invitation"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea
+              id="sender-message"
+              name="message"
+              rows="4"
+              placeholder="Share role details, interview availability, or questions..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Open in Email Client
+          </button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Santhoshi Sampathu. Built for recruitment &amp; professional outreach.</p>
+      <div class="footer-links">
+        <a href="mailto:santhoshisampath6@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/santhoshi-sampath-a22b72331/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag" id="modal-category">PROJECT</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-description" class="modal-desc"></p>
+
+        <div class="modal-section">
+          <h4>Problem &amp; Goal</h4>
+          <p id="modal-goal"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Key Features Implemented</h4>
+          <ul id="modal-features" class="feature-bullets"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Skills &amp; Focus</h4>
+          <div id="modal-tags" class="tag-row"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
